@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Sitio Web</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Mi Sitio Web</h1>
+
+        <nav class="menu">
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#login">Login</a></li>
+                <li><a href="#registro">Registro</a></li>
+                <li><a href="#contacto">Contáctenos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="inicio" class="card-section">
+            <h2>Bienvenidos</h2>
+            <p>Este es un sitio web creado con HTML y CSS.</p>
+
+            <h3>Servicios</h3>
+            <ul>
+                <li>Desarrollo web</li>
+                <li>Diseño gráfico</li>
+                <li>Soporte técnico</li>
+                <li>Ventas</li>
+            </ul>
+
+            <h3>Tabla de productos</h3>
+            <table>
+                <tr>
+                    <th>Producto</th>
+                    <th>Precio</th>
+                </tr>
+                <tr>
+                    <td>Curso HTML</td>
+                    <td>$50</td>
+                </tr>
+                <tr>
+                    <td>Curso CSS</td>
+                    <td>$60</td>
+                </tr>
+            </table>
+
+            <h3>Imagen</h3>
+            <img src="imagen.jpg" alt="Imagen de ejemplo" width="300">
+
+            <h3>Video</h3>
+            <video controls width="300">
+                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">                Tu navegador no soporta video.
+            </video>
+        </section>
+
+        <section id="login" class="card-section">
+            <h2>Login</h2>
+
+            <form class="formulario">
+                <label for="login-email">Email</label>
+                <input id="login-email" type="email" placeholder="Ingrese su correo">
+
+                <label for="login-password">Contraseña</label>
+                <input id="login-password" type="password" placeholder="Ingrese su contraseña">
+
+                <button type="submit">Ingresar</button>
+
+                <p><a href="#recuperar">¿Olvidaste tu contraseña?</a></p>
+            </form>
+        </section>
+
+        <section id="registro" class="card-section">
+            <h2>Registro</h2>
+
+            <form class="formulario">
+                <label for="nombre">Nombre</label>
+                <input id="nombre" type="text" placeholder="Ingrese su nombre">
+
+                <label for="registro-email">Email</label>
+                <input id="registro-email" type="email" placeholder="Ingrese su correo">
+
+                <label for="registro-password">Contraseña</label>
+                <input id="registro-password" type="password" placeholder="Cree una contraseña">
+
+                <button type="submit">Registrarse</button>
+            </form>
+        </section>
+
+        <section id="recuperar" class="card-section">
+            <h2>Recuperar contraseña</h2>
+
+            <form class="formulario">
+                <label for="recuperar-email">Ingrese su correo</label>
+                <input id="recuperar-email" type="email" placeholder="correo@ejemplo.com">
+
+                <button type="submit">Recuperar</button>
+            </form>
+        </section>
+
+        <section id="contacto" class="card-section">
+            <h2>Contáctenos</h2>
+
+            <p>Email: josemedina0805@gmail.com</p>
+            <p>Teléfono: 3013989972</p>
+
+            <form class="formulario">
+                <label for="contacto-nombre">Nombre</label>
+                <input id="contacto-nombre" type="text" placeholder="Tu nombre">
+
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" rows="5" placeholder="Escribe tu mensaje"></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Mi Sitio Web</p>
+    </footer>
+
+</body>
+</html>
